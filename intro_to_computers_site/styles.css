@@ -1,0 +1,32 @@
+/* Shared site stylesheet for Intro to Computers */
+:root{
+  --bg:#f9fafb;
+  --text:#1f2937;
+  --primary:#652C9B;
+  --nav:#72C8E9;
+  --max-width:900px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+header, footer{background:var(--primary); color:#fff; padding:20px; text-align:center}
+nav{background:var(--nav); padding:10px; text-align:center}
+nav a{color:#fff; margin:0 10px; text-decoration:none; font-weight:700}
+nav a:hover{text-decoration:underline}
+main{max-width:var(--max-width); margin:20px auto; padding:20px}
+h1,h2,h3{color:var(--primary); margin:0 0 10px 0}
+.note{background:#fff; padding:15px; border-radius:8px; box-shadow:0 0 5px rgba(0,0,0,0.08); margin-bottom:20px}
+ul{margin-left:20px}
+img, iframe{display:block; margin:10px auto; max-width:100%}
+footer p, footer a{color:#fff; font-size:14px}
+footer a{color:#e6e6e6}
+@media (max-width:600px){
+  nav{font-size:14px}
+  main{padding:12px}
+}
